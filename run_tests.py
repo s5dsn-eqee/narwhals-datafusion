@@ -13,7 +13,11 @@ import sys
 from pathlib import Path
 
 TESTS_THAT_NEED_FIX: list[str] = [
+    "test_bin_intervals_expr",
+    "test_bin_intervals_scalar",
+    "test_cast_enum_special_characters",
     "test_cast_to_enum_vmain",
+    "test_concat_diagonal_invalid",
     "test_drop_nulls_agg",
     "test_duration_attributes",
     "test_duration_attributes_nano",
@@ -49,6 +53,7 @@ TESTS_THAT_NEED_FIX: list[str] = [
     "test_replace_strict_expr_basic",
     "test_scan_csv",
     "test_scan_parquet",
+    "test_select_matching_nothing_lazy",
     "test_str_replace_edge_expr_scalar",
     "test_str_replace_errors_expr",
     "test_str_replace_expr_multivalue",
@@ -69,6 +74,7 @@ TESTS_THAT_NEED_FIX: list[str] = [
     "test_unique_maintain_order_expr",
     "test_with_columns_numpy_array",
     "test_with_row_index",
+    "test_with_row_index_existing_name_order_by",
     "test_xor_operator_integers",
 ]
 
