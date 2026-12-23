@@ -9,7 +9,7 @@ dynamic = ["version"]
 description = "Apache DataFusion backend for Narwhals, via the Narwhals plugin system"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
   # floor only; the tested release is the `narwhals/` submodule tag
   "narwhals>=2.27",
@@ -21,7 +21,6 @@ dependencies = [
 classifiers = [
   "Development Status :: 4 - Beta",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
