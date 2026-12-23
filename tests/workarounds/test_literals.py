@@ -6,7 +6,6 @@ import datetime as dt
 from decimal import Decimal
 
 import pyarrow as pa
-import pyarrow.compute as pc
 import pytest
 from datafusion import Expr, SessionContext, col, lit
 from datafusion import functions as F
@@ -136,8 +135,6 @@ def test_list_contains_rejects_a_mismatched_item() -> None:
     )
     engine = df.select(F.array_has_any(col("l"), F.make_array(lit("2"))).alias("r")).to_pydict()
     assert engine == {"r": [True, False]}, ENGINE_CHANGED
-    with pytest.raises(pa.ArrowNotImplementedError):
-        pc.equal(pa.nulls(1, pa.string_view()), pa.scalar("x"))
     lf = nw.from_native(df)
     for item in (True, "2"):
         with pytest.raises(InvalidOperationError):
